@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>のぶのゆるブログ</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  .page { transition: opacity 0.3s ease-in-out; }
+</style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div class="max-w-5xl mx-auto p-4 md:p-6 flex flex-col md:flex-row justify-between items-center gap-4">
+    <div class="text-center md:text-left">
+      <h1 class="text-3xl font-bold text-gray-900">のぶのゆるブログ</h1>
+      <p class="text-gray-500 text-sm">日常 / 犬 / 4コマ漫画</p>
+    </div>
+    <nav class="flex space-x-2 md:space-x-6">
+      <button onclick="showPage('home')" class="px-3 py-1 text-blue-600 hover:bg-blue-50 rounded-lg transition">ホーム</button>
+      <button onclick="showPage('blog')" class="px-3 py-1 text-blue-600 hover:bg-blue-50 rounded-lg transition">ブログ</button>
+      <button onclick="showPage('comic')" class="px-3 py-1 text-blue-600 hover:bg-blue-50 rounded-lg transition">4コマ</button>
+      <button onclick="showPage('about')" class="px-3 py-1 text-blue-600 hover:bg-blue-50 rounded-lg transition">プロフィール</button>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto p-6 min-h-[70vh]">
+
+  <section id="home" class="page">
+    <div class="bg-white rounded-2xl shadow-sm p-8 text-center border border-gray-100">
+      <h2 class="text-2xl font-bold mb-4">ようこそ！</h2>
+      <p class="text-gray-600 leading-relaxed">広島で犬とのんびり暮らしながら、日々の出来事を綴っています。<br>不定期で4コマ漫画も更新中。</p>
+      <div class="mt-8">
+        <img src="https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8" class="rounded-2xl mx-auto max-w-full h-auto shadow-lg" alt="看板犬のイメージ">
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="page hidden">
+    <h2 class="text-2xl font-bold mb-6 border-l-4 border-blue-500 pl-4">最新の記事</h2>
+    <div class="grid gap-8">
+      <article class="bg-white rounded-2xl shadow-sm overflow-hidden flex flex-col md:flex-row hover:shadow-md transition">
+        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d" class="md:w-72 h-48 object-cover">
+        <div class="p-6">
+          <span class="text-xs font-bold text-blue-500 uppercase tracking-wider">Daily</span>
+          <h3 class="text-xl font-bold mt-1 mb-2">のんびりお散歩日和</h3>
+          <p class="text-gray-600 text-sm">今日は天気が良かったので、近所の公園まで足を伸ばしました。</p>
+          <p class="text-gray-400 text-xs mt-4">2026.03.06</p>
+        </div>
+      </article>
+      <article class="bg-white rounded-2xl shadow-sm overflow-hidden flex flex-col md:flex-row hover:shadow-md transition">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" class="md:w-72 h-48 object-cover">
+        <div class="p-6">
+          <span class="text-xs font-bold text-green-500 uppercase tracking-wider">Cafe</span>
+          <h3 class="text-xl font-bold mt-1 mb-2">広島のお気に入りカフェ</h3>
+          <p class="text-gray-600 text-sm">静かな空間でブログを書く時間は至福です。コーヒーが美味しい。</p>
+          <p class="text-gray-400 text-xs mt-4">2026.03.04</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="comic" class="page hidden">
+    <h2 class="text-2xl font-bold mb-6 border-l-4 border-blue-500 pl-4">ゆるふわ4コマ</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-white rounded-2xl shadow-sm p-4 text-center border border-gray-100">
+        <img src="https://images.unsplash.com/photo-1526318472351-c75fcf070305" class="rounded-xl mb-3 w-full border border-gray-100">
+        <p class="font-bold">第1話：ごはんの合図</p>
+      </div>
+      <div class="bg-white rounded-2xl shadow-sm p-4 text-center border border-gray-100">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" class="rounded-xl mb-3 w-full border border-gray-100">
+        <p class="font-bold">第2話：散歩拒否？</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="page hidden">
+    <div class="bg-white rounded-2xl shadow-sm p-10 max-w-2xl mx-auto border border-gray-100">
+      <div class="text-center">
+        <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-blue-50 shadow-sm">
+        <h2 class="text-2xl font-bold mt-4">のぶ</h2>
+        <p class="text-blue-600 font-medium">広島県在住 / 犬バカ飼い主</p>
+      </div>
+      <div class="mt-8 space-y-4 text-gray-600 leading-relaxed">
+        <p>はじめまして！広島の片隅でのんびりと暮らしている「のぶ」です。</p>
+        <p>愛犬との何気ない日常を忘れないように、文章と4コマ漫画で残していくことにしました。散歩の途中で見つけた綺麗な景色や、美味しいコーヒーの話もたまにします。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-white mt-12 border-t border-gray-100">
+  <div class="max-w-5xl mx-auto py-8 px-6 text-center text-gray-400 text-sm">
+    <p>© 2026 のぶのゆるブログ</p>
+    <p class="mt-2">Made with Tailwind CSS</p>
+  </div>
+</footer>
+
+<script>
+function showPage(pageId){
+  // ページ切り替え
+  document.querySelectorAll('.page').forEach(p => p.classList.add('hidden'));
+  document.getElementById(pageId).classList.remove('hidden');
+  
+  // スクロールをトップに戻す
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+</script>
+
+</body>
+</html>
